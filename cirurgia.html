@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="sobre.css">
+    <title>HOSPITAL GERAL - Sobre</title>
+</head>
+<body>
+     <header>
+        <div class="menu">
+            <div class="logo-menu">
+                <img class="logo" src="https://i.pinimg.com/webp/1200x/f8/53/a4/f853a46561e0fc572b7cb507b85d029d.webp">
+                <h1>HOSPITAL GERAL</h1>
+            </div>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li class="mobile-user"><a href="perfil.html"><i class="fa-regular fa-circle-user"></i></a></li>
+                </ul>
+            </nav>
+
+            <div class="mobile-menu">
+                <div class="hamburguer">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="cirurgia">
+            <h2>Cirurgia Geral</h2>
+            <P>A cirurgia geral é uma especialidade médica que se concentra no diagnóstico e tratamento de condições que requerem intervenção cirúrgica. Os cirurgiões gerais são treinados para realizar uma ampla variedade de procedimentos cirúrgicos, desde cirurgias de emergência até cirurgias eletivas. Eles tratam uma variedade de condições, incluindo doenças do trato gastrointestinal, hérnias, apendicite, colecistite e muitos outros problemas que podem exigir cirurgia.</P>
+        </section>
+     <fieldset>
+        <legend>Agendamento de Consulta</legend>
+        <form action="#" method="post">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+             <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" required><br><br>
+             <label for="nome">Nome do responsavel:</label><br>
+            <label for="data">Data da Consulta:</label><br>
+            <input type="date" id="data" name="data" required><br><br>
+            <label for="hora">Hora da Consulta:</label><br>
+            <input type="time" id="hora" name="hora" required><br><br>
+            <input type="submit" value="Agendar Consulta">
+     </fieldset>
+      <fieldset>
+        <legend>detalhes do procedimento</legend>
+        <form action="#" method="post">
+            <label for="sintomas">sintomas</label><br>
+            <input type="text" id="sintomas" name="sintomas" required><br><br>
+             <label for="nome">Nome da cirurgia:</label><br>
+             <select>
+    <option value="apendicectomia">Apendicectomia</option>
+    <option value="colecistectomia">Colecistectomia</option>
+    <option value="herniorrafia">Herniorrafia</option>
+    <option value="laparotomia exploradora">Laparotomia Exploradora</option>
+             </select>
+     </fieldset>
+        <fieldset>
+        <legend>Esclarecimentos de Riscos</legend>
+        <form action="#" method="post">
+            <label for="riscos gerais">riscos gerais</label><br>
+            <input type="text" id="riscos gerais" name="riscos gerais" required><br><br>
+</select>
+     </fieldset>
+      <fieldset>
+        <legend>historico clinico</legend>
+        <form action="#" method="post">
+            <label for="alergias">alergias</label><br>
+           <select id="alergias" name="alergias">
+  <option value="penicilina">Penicilina</option>
+  <option value="latex">Latex</option>
+  <option value="outros">Outros</option>
+</select>
+             <label for="comorbidades">comorbidades</label>
+
+<select id="comorbidades" name="comorbidades">
+  <option value="diabetes">Diabetes</option>
+  <option value="hipertensao">Hipertensão</option>
+  <option value="asma">Asma</option>
+  <option value="outros">Outros</option>
+</select>
+
+
+
+     </fieldset>
+       <fieldset>
+        <legend>termo de consentimento</legend>
+        <form action="#" method="post">
+            <label for="SIM">Sim, autorizo o procedimento</label><br>
+            <input type="checkbox"id="SIM" name="SIM" required><br><br>
+             <label for="NAO">Não, não autorizo o procedimento</label><br>
+               <input type="checkbox"id="NAO" name="NAO" required><br><br>
+     </fieldset>
+     <button>Enviar</button>
+     
+    </main>
+    <footer>
+        <p>&copy; 2024 Hospital Geral. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

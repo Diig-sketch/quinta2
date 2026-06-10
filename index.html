@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="index.css">
+    <title>HOSPITAL GERAL</title>
+</head>
+
+<body>
+    <header>
+        <div class="menu">
+            <div class="logo-menu">
+                <img class="logo" src="https://i.pinimg.com/webp/1200x/f8/53/a4/f853a46561e0fc572b7cb507b85d029d.webp">
+                <h1>HOSPITAL GERAL</h1>
+            </div>
+
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li class="mobile-user"><a href="perfil.html"><i class="fa-regular fa-circle-user"></i></a></li>
+                </ul>
+            </nav>
+
+            <div class="mobile-menu">
+                <div class="hamburguer">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <div class="welcome-content">
+                <h2>Bem-vindo ao Hospital Geral</h2>
+                <p>O Hospital Geral é um centro de saúde dedicado a fornecer cuidados médicos de alta qualidade para a
+                    comunidade. Nossa equipe de profissionais de saúde está comprometida em oferecer atendimento
+                    compassivo e eficaz para todos os nossos pacientes.</p>
+                <div class="container">
+                    <button class="btn">Agendar Consulta</button>
+                </div>
+            </div>
+            <div class="welcome-img">
+                <img src="https://i.pinimg.com/webp/1200x/e0/6d/f9/e06df9cec3903decb2ca826c8e902879.webp" alt="">
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="services-top-wrapper">
+                <div class="services-img">
+                    <img src="https://i.pinimg.com/1200x/36/d5/c0/36d5c078c68759407940bb0c6e3e2e9e.jpg"
+                        alt="Equipe Médica">
+                </div>
+
+                <div class="services-content">
+                    <h2>Nossos Serviços</h2>
+                    <p>Oferecemos uma ampla gama de serviços médicos para atender às necessidades de saúde da
+                        comunidade.</p>
+                    <ul class="atende-list">
+                        <li>
+                            <i class="fa-solid fa-ambulance"></i>
+                            <span>Atendimento de emergência 24 horas</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-stethoscope"></i>
+                            <span>Consultas médicas especializadas</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-flask-vial"></i>
+                            <span>Exames laboratoriais e de imagem</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-heart-pulse"></i>
+                            <span>Cirurgias e procedimentos médicos</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-bed-pulse"></i>
+                            <span>Cuidados intensivos</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="card-img-container">
+                        <img class="img-clinica"
+                            src="https://i.pinimg.com/736x/84/40/06/844006b386ad74ce0d448defaf6937bf.jpg"
+                            alt="Clínica Geral">
+                        <div class="card-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                    </div>
+                    <h3>Clínica Geral</h3>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="card-img-container">
+                        <img class="img-pediatria"
+                            src="https://i.pinimg.com/736x/1a/a8/65/1aa8652025c0b047781b2a6498cc94c9.jpg"
+                            alt="Pediatria">
+                        <div class="card-icon"><i class="fa-solid fa-baby"></i></div>
+                    </div>
+                    <h3>Pediatria</h3>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="card-img-container">
+                        <img class="img-ginecologia"
+                            src="https://i.pinimg.com/webp/1200x/9f/83/53/9f835342e4a9cb6e640964e01bf914fa.webp"
+                            alt="Ginecologia e Obstetrícia">
+                        <div class="card-icon"><i class="fa-solid fa-person-pregnant"></i></div>
+                    </div>
+                    <h3>Ginecologia & Obstetrícia</h3>
+                </div>
+
+                <div class="specialty-card">
+                    <div class="card-img-container">
+                        <img class="img-intensiva"
+                            src="https://i.pinimg.com/1200x/05/b6/36/05b6361b04ac6149987013a9c0f5c674.jpg"
+                            alt="Medicina Intensiva">
+                        <div class="card-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    </div>
+                    <h3>Medicina Intensiva</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="anos">
+            <div>
+                <h2>Há mais de 20 anos cuidando da sua saúde</h2>
+                <div class="anos-img">
+                    <img src="https://i.pinimg.com/webp/1200x/85/2d/3a/852d3ae66e2f216bcc1e074c7e0da8da.webp" alt="">
+                </div>
+            </div>
+        </section>
+
+        <div class="contact-cards-grid">
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-phone"></i></div>
+                <h3>(+876) 765 665</h3>
+                <p>Atendimento Geral e Urgências</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                <h3>contato@hospitalgeral.com</h3>
+                <p>Retornos em até 24h úteis</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <h3>Rua Exemplo, 123</h3>
+                <p>Centro da Cidade - CEP 12345-678</p>
+            </div>
+        </div>
+
+        <div class="map-container-wrapper">
+            <div id="mapa-contato"></div>
+        </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Hospital Geral. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="geral.js"></script>
+    <script>
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const navList = document.querySelector('.nav-list');
+        const hamburguer = document.querySelector('.hamburguer');
+
+        mobileMenu.addEventListener('click', () => {
+            navList.classList.toggle('active');
+            hamburguer.classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
